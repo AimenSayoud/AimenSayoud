@@ -10,7 +10,7 @@ I m currently studying computer science at the University Of Science And Technol
 *   🌍  I'm based in Algiers, Algeria
 *   ✉️  You can contact me at [aimennsayoud@gmail.com](mailto:aimennsayoud@gmail.com)
 *   🧠   node.js & Firebase developer 
-*   🤝  I'm open to collaborating on flutter projects
+*   🤝  I'm open to collaborate
 *   
 <p align="left">
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="Typescript" /></a>

@@ -20,8 +20,8 @@ I hold an **M.Sc. in High Performance Computing** (USTHB, 2025) and am completin
 
 #### Backend, Full-Stack & Native Systems
 - **[tethertone](https://github.com/AimenSayoud/tethertone)** ([Product Website](https://aimensayoud.github.io/tethertone-website/)) [![CI](https://github.com/AimenSayoud/tethertone/actions/workflows/ci.yml/badge.svg)](https://github.com/AimenSayoud/tethertone/actions/workflows/ci.yml) — Lossless, low-latency macOS-to-Android audio streaming over USB or Wi-Fi with QR pairing (`Kotlin Multiplatform`, `SwiftUI`, `ScreenCaptureKit`).
-- **[ocularis](https://github.com/AimenSayoud/ocularis)** ([Google Play](https://play.google.com/store/apps/details?id=dev.ocularis.app) · [Website](https://ocularis.app)) — Web showcase and interactive behavioral simulator for **Ocularis**, a published offline-first Android digital wellbeing app (native Kotlin Multiplatform client + `Next.js 16`, `React 19`, `TypeScript`).
-- **[RecrutementPlus_CRM_FullStack](https://github.com/AimenSayoud/RecrutementPlus_CRM_FullStack)** — Full-stack recruitment and document-processing platform (`FastAPI`, `PostgreSQL`, `Next.js`, `TypeScript`, `Docker`).
+- **[ocularis](https://github.com/AimenSayoud/ocularis)** ([Google Play](https://play.google.com/store/apps/details?id=dev.ocularis.app) · [Interactive Showcase](https://aimensayoud.github.io/ocularis/)) — Web showcase and interactive behavioral simulator for **Ocularis**, a published offline-first Android digital wellbeing app (native Kotlin Multiplatform client + `Next.js 16`, `React 19`, `TypeScript`).
+- **[RecrutementPlus_CRM_FullStack](https://github.com/AimenSayoud/RecrutementPlus_CRM_FullStack)** ([Interactive Showcase](https://aimensayoud.github.io/RecrutementPlus_CRM_FullStack/)) [![CI](https://github.com/AimenSayoud/RecrutementPlus_CRM_FullStack/actions/workflows/ci.yml/badge.svg)](https://github.com/AimenSayoud/RecrutementPlus_CRM_FullStack/actions/workflows/ci.yml) — Full-stack recruitment and document-processing platform (`FastAPI`, `PostgreSQL`, `Next.js`, `TypeScript`, `Docker`).
 
 ---
 

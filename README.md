@@ -21,7 +21,7 @@ I hold an **M.Sc. in High Performance Computing** (USTHB, 2025) and am completin
 #### Backend, Full-Stack & Native Systems
 - **[tethertone](https://github.com/AimenSayoud/tethertone)** [![CI](https://github.com/AimenSayoud/tethertone/actions/workflows/ci.yml/badge.svg)](https://github.com/AimenSayoud/tethertone/actions/workflows/ci.yml) — Lossless, low-latency macOS-to-Android audio streaming over USB or Wi-Fi with QR pairing (`Kotlin Multiplatform`, `SwiftUI`, `ScreenCaptureKit`).
 - **[RecrutementPlus_CRM_FullStack](https://github.com/AimenSayoud/RecrutementPlus_CRM_FullStack)** — Full-stack recruitment and document-processing platform (`FastAPI`, `PostgreSQL`, `Next.js`, `TypeScript`, `Docker`).
-- **[ocularis](https://github.com/AimenSayoud/ocularis)** — Web showcase and interactive behavioral simulator for an offline-first digital wellbeing Android app (`Next.js 16`, `React 19`, `TypeScript`, `Tailwind v4`).
+- **[ocularis](https://github.com/AimenSayoud/ocularis)** — Web showcase and interactive behavioral simulator for **Ocularis**, a published offline-first Android digital wellbeing app ([Google Play](https://play.google.com/store/apps/details?id=dev.ocularis.app); native Kotlin Multiplatform client + `Next.js 16`, `React 19`, `TypeScript`).
 
 ---
 

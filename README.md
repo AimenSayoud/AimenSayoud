@@ -2,7 +2,6 @@
 
 **Software, Data & Scientific Computing Engineer**  
 HPC & Distributed Data · Earth Observation & Geospatial ML · Full-Stack & Native Systems  
-Poznań, Poland · [LinkedIn](https://www.linkedin.com/in/aimen-sayoud) · [aimennsayoud@gmail.com](mailto:aimennsayoud@gmail.com)
 
 I hold an **M.Sc. in High Performance Computing** (USTHB, 2025) and am completing an English-taught **M.Sc. in Geoinformation and Spatial Management** at Poznań University of Life Sciences (PULS). I build scalable Python & R data pipelines, distributed computing & machine-learning workflows, Earth-observation analytics, and production web & native systems.
 

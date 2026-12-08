@@ -1,7 +1,7 @@
 # Aimen Sayoud
 
 **Software, Data & Scientific Computing Engineer**  
-HPC & Distributed Data · Earth Observation & Geospatial ML · Edge Computer Vision · Full-Stack & Native Systems
+HPC & Distributed Data Engineering | Earth Observation & Geospatial ML | Full-Stack & Systems Development
 
 I hold an **M.Sc. in High Performance Computing** (USTHB, 2025) and am completing an English-taught **M.Sc. in Geoinformation and Spatial Management** at Poznań University of Life Sciences (PULS). I build CI-verified Python & R scientific pipelines, distributed analytics, offline edge computer vision systems, and production web & native apps.
 
